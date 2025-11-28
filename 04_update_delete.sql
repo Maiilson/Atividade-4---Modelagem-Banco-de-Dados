@@ -1,0 +1,3 @@
+-- UPDATE & DELETE (FULL)
+UPDATE ANIMAL SET id_animal = 2 WHERE id_animal = 1;
+DELETE FROM ANIMAL WHERE id_animal = 2;

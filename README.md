@@ -1,1 +1,2 @@
-# Atividade-4---Modelagem-Banco-de-Dados
+# README (FULL VERSION WILL BE RESTORED NEXT)
+Placeholder.
